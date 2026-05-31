@@ -1,0 +1,7 @@
+Variable,Description,Source
+debt_service_pct_revenue,Interest payments as % of government revenue (KEY DEBT SERVICE METRIC),World Bank/Calculated
+bubble_index,"Ray Dalio Bubble Index (0-100, higher = more bubble-like)",Calculated
+debt_cycle_stage,Debt cycle stage number (1-5),Calculated
+debt_cycle_name,"Debt cycle stage name (EARLY_CYCLE, BUBBLE, TOP_CRISIS, DEPRESSION, RECOVERY)",Calculated
+bubble_comp1_asset_price,Bubble component: Asset price elevation,Calculated
+bubble_comp2_sustainability,Bubble component: Unsustainable conditions (debt growth vs GDP growth),Calculated

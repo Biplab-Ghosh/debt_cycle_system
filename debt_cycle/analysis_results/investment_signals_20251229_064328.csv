@@ -1,0 +1,3 @@
+country,year,sustainability_score,signal,signal_rank,debt_gdp,gdp_growth,inflation,current_account_pct_gdp,gross_savings,fx_reserves_pct_gdp,net_fdi_pct_gdp,credit_rating_score,estimated_bond_spread,component_growth,component_external,component_savings,component_inflation,component_fx_reserves,component_capital_flows,component_credit,component_spread,component_debt_level
+JPN,2024,73.4375,BUY,4,,0.104309021773304,2.73853681635241,4.823148080057345,31.068062509507,30.555857973552925,-4.743434621597154,85,75.0,30,100,85,100,100,20,85,80,
+USA,2024,55.75,HOLD,3,118.110809413059,2.79300127716779,2.94952520485207,-4.122624634152838,17.8108789729135,3.165239244613448,-0.0873327477730787,95,141.221618826118,70,30,50,100,25,40,95,80,45.0

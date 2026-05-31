@@ -1,0 +1,39 @@
+Variable,Description,Source
+year,Year of observation,Derived
+country,Country code (ISO 3-letter),Input
+debt_gdp,General government gross debt as % of GDP,World Bank
+gdp_current,GDP at current prices in US dollars,World Bank
+gdp_growth,Real GDP growth rate (annual %),World Bank
+inflation,Inflation rate based on consumer price index,World Bank
+current_account,Current account balance in current US$,World Bank
+gross_savings,Gross savings as % of GDP,World Bank
+govt_revenue,Government revenue as % of GDP,World Bank
+interest_rate_real,Real interest rate (%),World Bank
+fx_reserves,Total foreign exchange reserves including gold (US$),World Bank
+fx_reserves_months_imports,Reserves measured in months of imports,World Bank
+fdi_inflows,Foreign direct investment net inflows (US$),World Bank
+fdi_outflows,Foreign direct investment net outflows (US$),World Bank
+portfolio_equity_inflows,Portfolio equity net inflows (US$),World Bank
+net_capital_flows,Net capital account transactions (US$),World Bank
+external_debt_stocks,Total external debt stocks (US$),World Bank
+short_term_debt,Short-term external debt (US$),World Bank
+debt_service_ratio,Total debt service as % of exports,World Bank
+market_cap_gdp,Stock market capitalization as % of GDP,World Bank
+domestic_credit,Domestic credit provided by financial sector (% GDP),World Bank
+exchange_rate,Official exchange rate (LCU per US$),World Bank
+exports_gdp,Exports of goods and services (% GDP),World Bank
+imports_gdp,Imports of goods and services (% GDP),World Bank
+trade_balance,Net trade balance (US$),World Bank
+credit_rating_sp,S&P sovereign credit rating,Manual/API
+credit_rating_score,"Numerical credit score (0-100, higher is better)",Calculated
+estimated_bond_spread,Estimated sovereign bond spread vs US Treasury (bps),Calculated
+gdp_trillion,GDP in trillions of US dollars,Calculated
+fx_reserves_pct_gdp,FX reserves as % of GDP,Calculated
+current_account_pct_gdp,Current account balance as % of GDP,Calculated
+net_fdi,Net FDI (inflows minus outflows),Calculated
+net_fdi_pct_gdp,Net FDI as % of GDP,Calculated
+external_debt_pct_gdp,External debt as % of GDP,Calculated
+short_term_debt_ratio,Short-term debt as % of total external debt,Calculated
+trade_balance_pct_gdp,Trade balance as % of GDP,Calculated
+est_interest_payment,Estimated annual interest payment on government debt,Calculated
+est_interest_pct_revenue,Estimated interest payment as % of government revenue,Calculated
